@@ -153,4 +153,9 @@ The app will start in the R Shiny process and display its local URL in the conso
 
 ## License
 
-No license has been specified yet. All rights are reserved unless a license is added to this repository.
+Akhil A V
+
+Integrated MSc Computer Science (Artificial Intelligence and Machine Learning)
+Bharata Mata College, Mahatma Gandhi University
+
+GitHub: https://github.com/akhilav-28
