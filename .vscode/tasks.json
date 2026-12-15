@@ -1,0 +1,24 @@
+
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run R File in Terminal",
+            "type": "process",
+            "command": "C:\\Program Files\\R\\R-4.6.1\\bin\\Rscript.exe",
+            "args": [
+                "--vanilla",
+                "${file}"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": false
+            }
+        }
+    ]
+}

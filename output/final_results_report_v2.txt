@@ -1,0 +1,362 @@
+====================================================
+KERALA SOLAR RADIATION FORECASTING
+FINAL RESULTS REPORT
+====================================================
+
+1. OVERALL MODEL PERFORMANCE
+
+             Model Samples      MAE      MSE     RMSE R_squared
+ Linear Regression   67522 58.04412 5062.321 71.14999 0.9254157
+     Random Forest   67522 21.36327 1832.071 42.80270 0.9730077
+           XGBoost   67522 21.43610 1775.084 42.13174 0.9738473
+
+BEST MODELS BY METRIC
+Best MAE: Random Forest 
+Best RMSE: XGBoost 
+Best R-squared: XGBoost 
+
+
+2. DISTRICT-WISE MODEL PERFORMANCE
+
+           District             Model Samples      MAE      MSE     RMSE
+          Alappuzha Linear Regression    4823 57.95161 4979.528 70.56577
+          Alappuzha     Random Forest    4823 21.78059 1862.334 43.15477
+          Alappuzha           XGBoost    4823 21.92930 1788.109 42.28604
+          Ernakulam Linear Regression    4823 56.27143 4772.939 69.08646
+          Ernakulam     Random Forest    4823 21.01862 1778.250 42.16930
+          Ernakulam           XGBoost    4823 21.31052 1771.222 42.08589
+             Idukki Linear Regression    4823 56.45878 4825.337 69.46464
+             Idukki     Random Forest    4823 21.27186 1692.580 41.14098
+             Idukki           XGBoost    4823 21.54545 1674.193 40.91691
+             Kannur Linear Regression    4823 57.10680 4856.171 69.68623
+             Kannur     Random Forest    4823 21.01166 1809.260 42.53539
+             Kannur           XGBoost    4823 21.03935 1755.376 41.89721
+          Kasaragod Linear Regression    4823 60.07497 5519.035 74.29021
+          Kasaragod     Random Forest    4823 21.85714 1973.628 44.42553
+          Kasaragod           XGBoost    4823 22.10622 1956.752 44.23519
+             Kollam Linear Regression    4823 57.02277 4743.455 68.87275
+             Kollam     Random Forest    4823 20.02845 1559.233 39.48713
+             Kollam           XGBoost    4823 19.68058 1452.503 38.11171
+           Kottayam Linear Regression    4823 56.72668 4866.111 69.75752
+           Kottayam     Random Forest    4823 21.43295 1836.898 42.85905
+           Kottayam           XGBoost    4823 21.50620 1773.014 42.10717
+          Kozhikode Linear Regression    4823 58.75334 5232.235 72.33419
+          Kozhikode     Random Forest    4823 22.00709 2089.772 45.71403
+          Kozhikode           XGBoost    4823 21.93020 1998.583 44.70552
+         Malappuram Linear Regression    4823 57.01575 4866.893 69.76312
+         Malappuram     Random Forest    4823 20.87528 1796.985 42.39086
+         Malappuram           XGBoost    4823 20.88184 1767.460 42.04117
+           Palakkad Linear Regression    4823 58.61296 5154.552 71.79521
+           Palakkad     Random Forest    4823 21.23023 1856.220 43.08388
+           Palakkad           XGBoost    4823 21.31343 1785.520 42.25541
+     Pathanamthitta Linear Regression    4823 56.50449 4853.433 69.66659
+     Pathanamthitta     Random Forest    4823 21.21050 1757.842 41.92662
+     Pathanamthitta           XGBoost    4823 21.32962 1690.753 41.11876
+ Thiruvananthapuram Linear Regression    4823 61.94326 5645.717 75.13799
+ Thiruvananthapuram     Random Forest    4823 21.58768 1707.902 41.32677
+ Thiruvananthapuram           XGBoost    4823 21.14437 1585.057 39.81278
+           Thrissur Linear Regression    4823 56.57416 4705.005 68.59304
+           Thrissur     Random Forest    4823 19.80728 1607.344 40.09170
+           Thrissur           XGBoost    4823 19.91637 1540.290 39.24653
+            Wayanad Linear Regression    4823 61.60071 5852.077 76.49887
+            Wayanad     Random Forest    4823 23.96639 2320.741 48.17407
+            Wayanad           XGBoost    4823 24.47199 2312.342 48.08682
+ R_squared
+ 0.9286941
+ 0.9733317
+ 0.9743946
+ 0.9237369
+ 0.9715867
+ 0.9716990
+ 0.9259759
+ 0.9740346
+ 0.9743167
+ 0.9274925
+ 0.9729859
+ 0.9737905
+ 0.9156286
+ 0.9698285
+ 0.9700865
+ 0.9371980
+ 0.9793562
+ 0.9807693
+ 0.9246422
+ 0.9715534
+ 0.9725427
+ 0.9201549
+ 0.9681096
+ 0.9695012
+ 0.9253376
+ 0.9724327
+ 0.9728856
+ 0.9210572
+ 0.9715717
+ 0.9726545
+ 0.9307924
+ 0.9749340
+ 0.9758907
+ 0.9310599
+ 0.9791447
+ 0.9806448
+ 0.9280409
+ 0.9754170
+ 0.9764425
+ 0.9104699
+ 0.9644953
+ 0.9646238
+
+
+3. XGBOOST DISTRICT RANKING
+
+           District   Model Samples      MAE      MSE     RMSE R_squared
+             Kollam XGBoost    4823 19.68058 1452.503 38.11171 0.9807693
+           Thrissur XGBoost    4823 19.91637 1540.290 39.24653 0.9764425
+         Malappuram XGBoost    4823 20.88184 1767.460 42.04117 0.9728856
+             Kannur XGBoost    4823 21.03935 1755.376 41.89721 0.9737905
+ Thiruvananthapuram XGBoost    4823 21.14437 1585.057 39.81278 0.9806448
+          Ernakulam XGBoost    4823 21.31052 1771.222 42.08589 0.9716990
+           Palakkad XGBoost    4823 21.31343 1785.520 42.25541 0.9726545
+     Pathanamthitta XGBoost    4823 21.32962 1690.753 41.11876 0.9758907
+           Kottayam XGBoost    4823 21.50620 1773.014 42.10717 0.9725427
+             Idukki XGBoost    4823 21.54545 1674.193 40.91691 0.9743167
+          Alappuzha XGBoost    4823 21.92930 1788.109 42.28604 0.9743946
+          Kozhikode XGBoost    4823 21.93020 1998.583 44.70552 0.9695012
+          Kasaragod XGBoost    4823 22.10622 1956.752 44.23519 0.9700865
+            Wayanad XGBoost    4823 24.47199 2312.342 48.08682 0.9646238
+
+
+4. DAYTIME VS NIGHTTIME PERFORMANCE
+
+    Period             Model Samples        MAE         MSE      RMSE
+   Daytime Linear Regression   33726 70.7869483 7323.394034 85.576831
+   Daytime     Random Forest   33726 42.0688081 3661.341820 60.509023
+   Daytime           XGBoost   33726 41.2861516 3542.826141 59.521644
+ Nighttime Linear Regression   33796 45.3276910 2805.930587 52.971035
+ Nighttime     Random Forest   33796  0.7006099    6.588608  2.566828
+ Nighttime           XGBoost   33796  1.6271707   11.002899  3.317062
+   R_squared
+   0.8805630
+   0.9402873
+   0.9422202
+ -18.1509806
+   0.9550316
+   0.9249032
+
+
+BEST MODEL BY PERIOD (RMSE)
+
+    Period         Model Samples        MAE         MSE      RMSE R_squared
+   Daytime       XGBoost   33726 41.2861516 3542.826141 59.521644 0.9422202
+ Nighttime Random Forest   33796  0.7006099    6.588608  2.566828 0.9550316
+
+
+5. DISTRICT-WISE DAYTIME/NIGHTTIME PERFORMANCE
+
+           District    Period             Model Samples        MAE         MSE
+          Alappuzha   Daytime Linear Regression    2409 68.0218653 6868.626131
+          Alappuzha   Daytime     Random Forest    2409 42.8386572 3721.507203
+          Alappuzha   Daytime           XGBoost    2409 41.8875657 3567.570537
+          Alappuzha Nighttime Linear Regression    2414 47.9022059 3094.342480
+          Alappuzha Nighttime     Random Forest    2414  0.7661299    7.012525
+          Alappuzha Nighttime           XGBoost    2414  2.0123795   12.332791
+          Ernakulam   Daytime Linear Regression    2409 69.9142951 7049.433019
+          Ernakulam   Daytime     Random Forest    2409 41.5202498 3555.608096
+          Ernakulam   Daytime           XGBoost    2409 41.3813212 3539.454864
+          Ernakulam Nighttime Linear Regression    2414 42.6568303 2501.160888
+          Ernakulam Nighttime     Random Forest    2414  0.5594620    4.573219
+          Ernakulam Nighttime           XGBoost    2414  1.2812899    6.651049
+             Idukki   Daytime Linear Regression    2409 70.5565396 7265.484142
+             Idukki   Daytime     Random Forest    2409 41.9019141 3383.902261
+             Idukki   Daytime           XGBoost    2409 41.3051168 3342.453610
+             Idukki Nighttime Linear Regression    2414 42.3902292 2390.243651
+             Idukki Nighttime     Random Forest    2414  0.6845445    4.761029
+             Idukki Nighttime           XGBoost    2414  1.8267125    9.388067
+             Kannur   Daytime Linear Regression    2409 69.6077939 6963.990053
+             Kannur   Daytime     Random Forest    2409 41.2971177 3613.458200
+             Kannur   Daytime           XGBoost    2409 40.6684092 3504.185141
+             Kannur Nighttime Linear Regression    2414 44.6316899 2752.718408
+             Kannur Nighttime     Random Forest    2414  0.7682145    8.798171
+             Kannur Nighttime           XGBoost    2414  1.4509478   10.189769
+          Kasaragod   Daytime Linear Regression    2409 69.5170461 7273.786719
+          Kasaragod   Daytime     Random Forest    2409 42.8088568 3941.178403
+          Kasaragod   Daytime           XGBoost    2409 42.5380709 3905.891019
+          Kasaragod Nighttime Linear Regression    2414 50.6524479 3767.918393
+          Kasaragod Nighttime     Random Forest    2414  0.9488198   10.153123
+          Kasaragod Nighttime           XGBoost    2414  1.7166824   11.649930
+             Kollam   Daytime Linear Regression    2409 69.2730017 6818.446446
+             Kollam   Daytime     Random Forest    2409 39.4843360 3116.735247
+             Kollam   Daytime           XGBoost    2409 38.0023987 2900.651063
+             Kollam Nighttime Linear Regression    2414 44.7979193 2672.762353
+             Kollam Nighttime     Random Forest    2414  0.6128653    4.957573
+             Kollam Nighttime           XGBoost    2414  1.3967094    7.353961
+           Kottayam   Daytime Linear Regression    2409 71.5389030 7354.823619
+           Kottayam   Daytime     Random Forest    2409 42.3266042 3672.494015
+           Kottayam   Daytime           XGBoost    2409 41.7675083 3542.540253
+           Kottayam Nighttime Linear Regression    2414 41.9451416 2382.554020
+           Kottayam Nighttime     Random Forest    2414  0.5825812    5.104806
+           Kottayam Nighttime           XGBoost    2414  1.2868669    7.152279
+          Kozhikode   Daytime Linear Regression    2409 72.1301241 7583.148815
+          Kozhikode   Daytime     Random Forest    2409 43.3604571 4176.076138
+          Kozhikode   Daytime           XGBoost    2409 42.4076305 3990.534162
+          Kozhikode Nighttime Linear Regression    2414 45.4042644 2886.190388
+          Kozhikode Nighttime     Random Forest    2414  0.6979460    7.789792
+          Kozhikode Nighttime           XGBoost    2414  1.4951759   10.758155
+         Malappuram   Daytime Linear Regression    2409 70.7225134 7228.423191
+         Malappuram   Daytime     Random Forest    2409 41.1644269 3591.309217
+         Malappuram   Daytime           XGBoost    2409 40.4724383 3530.142488
+         Malappuram Nighttime Linear Regression    2414 43.3373787 2510.254880
+         Malappuram Nighttime     Random Forest    2414  0.6281549    6.377878
+         Malappuram Nighttime           XGBoost    2414  1.3318284    8.427838
+           Palakkad   Daytime Linear Regression    2409 70.5931284 7457.283174
+           Palakkad   Daytime     Random Forest    2409 41.8456658 3711.104908
+           Palakkad   Daytime           XGBoost    2409 40.6747607 3555.567249
+           Palakkad Nighttime Linear Regression    2414 46.6576060 2856.589785
+           Palakkad Nighttime     Random Forest    2414  0.6574857    5.178008
+           Palakkad Nighttime           XGBoost    2414  1.9922029   19.138055
+     Pathanamthitta   Daytime Linear Regression    2409 70.9296994 7344.580687
+     Pathanamthitta   Daytime     Random Forest    2409 41.9084529 3514.849987
+     Pathanamthitta   Daytime           XGBoost    2409 40.9209005 3366.273234
+     Pathanamthitta Nighttime Linear Regression    2414 42.1091517 2367.445845
+     Pathanamthitta Nighttime     Random Forest    2414  0.5554248    4.472868
+     Pathanamthitta Nighttime           XGBoost    2414  1.7789218   18.702531
+ Thiruvananthapuram   Daytime Linear Regression    2409 72.5763769 7728.937224
+ Thiruvananthapuram   Daytime     Random Forest    2409 42.3954475 3412.878057
+ Thiruvananthapuram   Daytime           XGBoost    2409 40.3876182 3162.568421
+ Thiruvananthapuram Nighttime Linear Regression    2414 51.3321734 3566.812065
+ Thiruvananthapuram Nighttime     Random Forest    2414  0.8230127    6.456961
+ Thiruvananthapuram Nighttime           XGBoost    2414  1.9409839   10.813137
+           Thrissur   Daytime Linear Regression    2409 67.3099369 6565.625156
+           Thrissur   Daytime     Random Forest    2409 39.0179277 3212.953909
+           Thrissur   Daytime           XGBoost    2409 38.4298388 3077.082386
+           Thrissur Nighttime Linear Regression    2414 45.8606216 2848.237902
+           Thrissur Nighttime     Random Forest    2414  0.6364225    5.060175
+           Thrissur Nighttime           XGBoost    2414  1.4412460    6.681361
+            Wayanad   Daytime Linear Regression    2409 78.3260519 9024.928105
+            Wayanad   Daytime     Random Forest    2409 47.0931993 4634.729833
+            Wayanad   Daytime           XGBoost    2409 47.1625452 4614.651541
+            Wayanad Nighttime Linear Regression    2414 44.9100144 2685.797156
+            Wayanad Nighttime     Random Forest    2414  0.8874752   11.544389
+            Wayanad Nighttime           XGBoost    2414  1.8284417   14.801666
+      RMSE   R_squared
+ 82.877175   0.8884155
+ 61.004157   0.9395421
+ 59.729143   0.9420429
+ 55.626814 -18.6970489
+  2.648117   0.9553617
+  3.511807   0.9214956
+ 83.960902   0.8777724
+ 59.628920   0.9383506
+ 59.493318   0.9386306
+ 50.011608 -20.1599590
+  2.138509   0.9613103
+  2.578963   0.9437318
+ 85.237809   0.8718587
+ 58.171318   0.9403181
+ 57.813957   0.9410492
+ 48.890118 -17.2596585
+  2.181978   0.9636293
+  3.063995   0.9282822
+ 83.450525   0.8872525
+ 60.112047   0.9414978
+ 59.196158   0.9432670
+ 52.466355 -16.3865158
+  2.966171   0.9444296
+  3.192142   0.9356401
+ 85.286498   0.8828231
+ 62.778805   0.9365097
+ 62.497128   0.9370782
+ 61.383372 -24.0683271
+  3.186397   0.9324503
+  3.413199   0.9224919
+ 82.573885   0.8933836
+ 55.827728   0.9512653
+ 53.857693   0.9546441
+ 51.698765 -14.3102217
+  2.226561   0.9716018
+  2.711819   0.9578748
+ 85.760268   0.8748379
+ 60.601106   0.9375027
+ 59.519243   0.9397142
+ 48.811413 -16.7140402
+  2.259382   0.9620463
+  2.674374   0.9468236
+ 87.081277   0.8780469
+ 64.622567   0.9328398
+ 63.170675   0.9358237
+ 53.723276 -19.9474860
+  2.791020   0.9434630
+  3.279963   0.9219191
+ 85.020134   0.8800598
+ 59.927533   0.9404099
+ 59.415002   0.9414249
+ 50.102444 -16.7952840
+  2.525446   0.9547870
+  2.903074   0.9402548
+ 86.355562   0.8736200
+ 60.918839   0.9371072
+ 59.628577   0.9397431
+ 53.447075 -20.1982928
+  2.275524   0.9615748
+  4.374706   0.8579796
+ 85.700529   0.8793144
+ 59.286170   0.9422443
+ 58.019594   0.9446857
+ 48.656406 -13.8920816
+  2.114916   0.9718641
+  4.324642   0.8823544
+ 87.914374   0.8862186
+ 58.419843   0.9497574
+ 56.236718   0.9534423
+ 59.722794 -18.2086387
+  2.541055   0.9652268
+  3.288334   0.9417671
+ 81.028545   0.8904614
+ 56.682924   0.9463962
+ 55.471456   0.9486630
+ 53.368885 -19.7641726
+  2.249483   0.9631104
+  2.584833   0.9512917
+ 94.999622   0.8506036
+ 68.078850   0.9232779
+ 67.931227   0.9236102
+ 51.824677 -19.4517380
+  3.397703   0.9120921
+  3.847293   0.8872887
+
+
+6. PERSISTENCE BASELINE COMPARISON
+
+                Model Samples      MAE      MSE     RMSE R_squared
+ Persistence Baseline   67522 62.52490 9502.974 97.48320 0.8599906
+    Linear Regression   67522 58.04412 5062.321 71.14999 0.9254157
+        Random Forest   67522 21.36327 1832.071 42.80270 0.9730077
+              XGBoost   67522 21.43610 1775.084 42.13174 0.9738473
+ MAE_improvement_percent RMSE_improvement_percent
+                0.000000                  0.00000
+                7.166389                 27.01308
+               65.832387                 56.09223
+               65.715893                 56.78051
+
+
+7. FINAL PROJECT FINDINGS
+
+Best overall RMSE model: XGBoost
+Best overall MAE model: Random Forest
+Best overall R-squared model: XGBoost
+XGBoost RMSE improvement over persistence baseline: 56.78%
+Random Forest RMSE improvement over persistence baseline: 56.09%
+
+Best XGBoost district by MAE: Kollam
+
+REPORT INTERPRETATION NOTES
+
+- Lower MAE, MSE and RMSE indicate smaller prediction errors.
+- Higher R-squared indicates better explained variation.
+- Negative baseline improvement means the model performed worse than persistence.
+- Daytime/nighttime classification uses fixed IST clock hours, not district-specific sunrise and sunset.
+- Low nighttime solar radiation can make nighttime evaluation metrics appear particularly strong.
+- The dashboard forecast is a historical-data-based scenario projection. Weather predictors are held at their last historical values; it is not a live weather forecast.
+
+====================================================
+END OF FINAL RESULTS REPORT
+====================================================

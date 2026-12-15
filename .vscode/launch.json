@@ -1,0 +1,13 @@
+
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run Current R Script",
+            "type": "node-terminal",
+            "request": "launch",
+            "command": "& \"C:\\Program Files\\R\\R-4.6.1\\bin\\Rscript.exe\" \"${file}\"",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}

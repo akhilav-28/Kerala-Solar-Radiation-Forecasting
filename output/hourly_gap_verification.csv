@@ -1,0 +1,15 @@
+"District","Records","One_hour_gaps","Other_gaps","Duplicate_timestamps","Missing_hour_gaps","Irregular_intervals","Backward_intervals","Expected_records","Expected_hourly_gaps"
+"Alappuzha",26304,26303,0,0,0,0,0,26304,26303
+"Ernakulam",26304,26303,0,0,0,0,0,26304,26303
+"Idukki",26304,26303,0,0,0,0,0,26304,26303
+"Kannur",26304,26303,0,0,0,0,0,26304,26303
+"Kasaragod",26304,26303,0,0,0,0,0,26304,26303
+"Kollam",26304,26303,0,0,0,0,0,26304,26303
+"Kottayam",26304,26303,0,0,0,0,0,26304,26303
+"Kozhikode",26304,26303,0,0,0,0,0,26304,26303
+"Malappuram",26304,26303,0,0,0,0,0,26304,26303
+"Palakkad",26304,26303,0,0,0,0,0,26304,26303
+"Pathanamthitta",26304,26303,0,0,0,0,0,26304,26303
+"Thiruvananthapuram",26304,26303,0,0,0,0,0,26304,26303
+"Thrissur",26304,26303,0,0,0,0,0,26304,26303
+"Wayanad",26304,26303,0,0,0,0,0,26304,26303

@@ -1,0 +1,11 @@
+
+{
+    "code-runner.runInTerminal": true,
+    "code-runner.saveFileBeforeRun": true,
+    "code-runner.clearPreviousOutput": true,
+    "code-runner.fileDirectoryAsCwd": false,
+    "code-runner.cwd": "C:\\Users\\avakh\\Downloads\\Kerala_Solar_Forecasting_Complete_Dataset_Shiny\\Kerala_Solar_Forecasting",
+    "code-runner.executorMap": {
+        "r": "& \"C:\\Program Files\\R\\R-4.6.1\\bin\\Rscript.exe\" --vanilla"
+    }
+}

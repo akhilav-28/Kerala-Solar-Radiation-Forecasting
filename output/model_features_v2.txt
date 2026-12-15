@@ -1,0 +1,11 @@
+solar_radiation_Wm2
+temperature_C
+dewpoint_C
+rainfall_mm
+wind_u_ms
+wind_v_ms
+wind_speed_ms
+hour_sin
+hour_cos
+day_sin
+day_cos
